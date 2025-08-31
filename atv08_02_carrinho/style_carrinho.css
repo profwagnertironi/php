@@ -1,0 +1,132 @@
+body {
+   font-family: Arial, sans-serif;
+   background-color: #f4f4f4;
+   margin: 0;
+   padding: 20px;
+}
+
+.container {
+   max-width: 800px;
+   margin: auto;
+   background-color: #fff;
+   padding: 20px;
+   border-radius: 8px;
+   box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+   color: #333;
+}
+
+.header-carrinho {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border-bottom: 2px solid #ddd;
+   padding-bottom: 10px;
+   margin-bottom: 20px;
+}
+
+.carrinho-info a {
+   text-decoration: none;
+   color: #007bff;
+   font-weight: bold;
+}
+
+.carrinho-info span {
+   background-color: #007bff;
+   color: white;
+   padding: 4px 8px;
+   border-radius: 50%;
+   font-size: 0.8em;
+   margin-left: 5px;
+}
+
+.carrinho-vazio {
+   text-align: center;
+   color: #888;
+   font-size: 1.2em;
+}
+
+.lista-carrinho {
+   list-style: none;
+   padding: 0;
+}
+
+.lista-carrinho li {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border-bottom: 1px solid #eee;
+   padding: 15px 0;
+}
+
+.item-info {
+   flex-grow: 1;
+}
+
+.item-info span {
+   font-size: 1.1em;
+   font-weight: bold;
+   color: #555;
+}
+
+.item-info p {
+   margin: 5px 0 0;
+   color: #28a745;
+   font-weight: bold;
+}
+
+.remover-link {
+   color: #dc3545;
+   text-decoration: none;
+   font-weight: bold;
+}
+
+.remover-link:hover {
+   text-decoration: underline;
+}
+
+.resumo-carrinho {
+   text-align: right;
+   margin-top: 20px;
+   padding-top: 20px;
+   border-top: 2px solid #ddd;
+}
+
+.resumo-carrinho p {
+   font-size: 1.4em;
+   font-weight: bold;
+   color: #333;
+}
+
+.botoes-acao {
+   margin-top: 20px;
+   text-align: center;
+}
+
+.botoes-acao a {
+   display: inline-block;
+   padding: 10px 15px;
+   text-decoration: none;
+   border-radius: 5px;
+   margin: 0 5px;
+}
+
+.btn-voltar {
+   background-color: #6c757d;
+   color: white;
+}
+
+.btn-limpar {
+   background-color: #dc3545;
+   color: white;
+}
+
+.btn-voltar:hover {
+   background-color: #5a6268;
+}
+
+.btn-limpar:hover {
+   background-color: #c82333;
+}
