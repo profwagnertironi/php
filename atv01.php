@@ -1,4 +1,4 @@
-<!--
+<!-- 
 Objetivo: Praticar os conceitos iniciais do PHP para simular uma resposta de servidor, baseado em um código de status HTTP.
 
 Cenário: Você está criando a "central de reclamações" do seu Back-End. O objetivo é que, ao receber um código de status HTTP, o seu script PHP retorne uma mensagem humanizada e divertida, como se estivesse "explicando o que aconteceu" para o usuário.
